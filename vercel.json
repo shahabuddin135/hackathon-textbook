@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "builds": [
+    { "src": "nextjs/package.json", "use": "@vercel/next" }
+  ],
+  "redirects": [
+    {
+      "source": "/physical-ai-humanoid-roboticsMake/:path*",
+      "destination": "https://shahabuddin135.github.io/physical-ai-humanoid-roboticsMake/:path*",
+      "permanent": false
+    }
+  ],
+  "routes": [
+    { "src": "/(.*)", "dest": "nextjs/$1" }
+  ]
+}
